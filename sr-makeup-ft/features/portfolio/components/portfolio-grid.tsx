@@ -53,6 +53,54 @@ const CATEGORY_TO_SERVICE: Record<string, string> = {
 
 const SAMPLE_LOOKS: PortfolioItem[] = [
   {
+    id: "m1",
+    title: "Cut Crease Glam Tierra & Champagne",
+    category: "social",
+    imageUrl: "/images/maquillaje/maquillaje-1-cut-crease-glam.jpg",
+    description:
+      "Cuenca marcada (cut crease) difuminada en tonos café cálido y champagne nacarado, doble delineado cat-eye en negro con acento blanco, cejas definidas y labios delineados en tono nude.",
+    idealFor: "Fiestas sociales, grados, cenas de gala y eventos nocturnos",
+    duration: "60 min aprox.",
+    isFeatured: true,
+    createdAt: "2026-12-26",
+  },
+  {
+    id: "m2",
+    title: "Delineado Gráfico Lila & Piel Porcelana",
+    category: "artistico",
+    imageUrl: "/images/maquillaje/maquillaje-2-grafico-lila.jpg",
+    description:
+      "Delineado gráfico ondulado en degradado lila y violeta sobre párpado limpio, piel efecto porcelana con rubor rosado difuminado en mejillas y nariz, y labios ombré en tono cereza suave.",
+    idealFor: "Conciertos, sesiones fotográficas, festivales y looks editoriales",
+    duration: "75 min aprox.",
+    isFeatured: true,
+    createdAt: "2026-12-26",
+  },
+  {
+    id: "m3",
+    title: "Artístico 'Spider & Eyes' con Glitter",
+    category: "artistico",
+    imageUrl: "/images/maquillaje/maquillaje-3-spider-eyes.jpg",
+    description:
+      "Diseño artístico de precisión en tonos rosa y vino con telaraña blanca trazada a mano en el lagrimal, detalle ilustrado de ojitos sobre la cuenca, destellos glitter en el párpado y delineado felino.",
+    idealFor: "Producciones creativas, Halloween glam, editoriales y eventos temáticos",
+    duration: "90 min aprox.",
+    isFeatured: true,
+    createdAt: "2026-12-26",
+  },
+  {
+    id: "m4",
+    title: "Caracterización FX 'Calavera Corazón'",
+    category: "artistico",
+    imageUrl: "/images/maquillaje/maquillaje-4-calavera-corazon.jpg",
+    description:
+      "Maquillaje artístico de medio rostro en tonos borgoña y vino profundo con cuenca en forma de corazón sombreado, nariz esquelética y dentadura pintada a mano con volumen 3D.",
+    idealFor: "Halloween, fiestas de disfraces, sesiones temáticas y caracterización FX",
+    duration: "90 min aprox.",
+    isFeatured: false,
+    createdAt: "2026-12-26",
+  },
+  {
     id: "1",
     title: "Novia Radiante & Piel Blindada",
     category: "novias",
@@ -61,32 +109,8 @@ const SAMPLE_LOOKS: PortfolioItem[] = [
       "Preparación facial hidratante de lujo, piel blindada resistente a lágrimas y sudor durante más de 16 horas, tonos tierra luminosos, pestañas efecto visón personalizadas y labios nude atemporales.",
     idealFor: "Bodas de día o noche, ceremonia religiosa y recepción",
     duration: "90 min aprox.",
-    isFeatured: true,
-    createdAt: "2026-01-01",
-  },
-  {
-    id: "2",
-    title: "Smokey Glam & Labios Nude",
-    category: "social",
-    imageUrl: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop",
-    description:
-      "Ojos ahumados difuminados en tonos café profundo y bronce con destellos dorados en el párpado, piel satinada de larga duración, contorno esculpido y pestañas postizas incluidas.",
-    idealFor: "Fiestas de gala, matrimonios como invitada y cenas nocturnas",
-    duration: "60 min aprox.",
-    isFeatured: true,
-    createdAt: "2026-01-02",
-  },
-  {
-    id: "3",
-    title: "Maquillaje Artístico 'Euphoria Glow'",
-    category: "artistico",
-    imageUrl: "https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?q=80&w=800&auto=format&fit=crop",
-    description:
-      "Diseño editorial con delineado gráfico flotante, perlas incrustadas a mano, pigmentos luminosos de alta definición y piel efecto cristal pensada para fotografía 4K.",
-    idealFor: "Sesiones fotográficas, editoriales, conciertos y pasarela",
-    duration: "90 min aprox.",
     isFeatured: false,
-    createdAt: "2026-01-03",
+    createdAt: "2026-01-01",
   },
   {
     id: "4",
@@ -97,32 +121,8 @@ const SAMPLE_LOOKS: PortfolioItem[] = [
       "Tonos rosados suaves con destellos perlados en el lagrimal, piel fresca y aterciopelada sin efecto pesado, rubor juvenil y fijación reforzada para bailar toda la noche.",
     idealFor: "Fiestas de 15 años, grados y celebraciones juveniles",
     duration: "75 min aprox.",
-    isFeatured: true,
+    isFeatured: false,
     createdAt: "2026-01-04",
-  },
-  {
-    id: "5",
-    title: "Editorial Golden Hour",
-    category: "artistico",
-    imageUrl: "https://images.unsplash.com/photo-1503104834685-7205e8607eb9?q=80&w=800&auto=format&fit=crop",
-    description:
-      "Maquillaje de alta definición con acabado glow dorado, piel hidratada con efecto húmedo natural, cejas orgánicas laminadas y toques cálidos en mejillas y labios.",
-    idealFor: "Producciones al aire libre, book personal y campañas",
-    duration: "75 min aprox.",
-    isFeatured: false,
-    createdAt: "2026-01-05",
-  },
-  {
-    id: "6",
-    title: "Social Glam 'Red Carpet'",
-    category: "social",
-    imageUrl: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=800&auto=format&fit=crop",
-    description:
-      "Look clásico de alfombra roja con piel ultra pulida de cobertura uniforme, delineado felino preciso y labios carmín mate de larga fijación sin transferencia.",
-    idealFor: "Eventos formales, grados y celebraciones especiales",
-    duration: "60 min aprox.",
-    isFeatured: false,
-    createdAt: "2026-01-06",
   },
   {
     id: "7",
